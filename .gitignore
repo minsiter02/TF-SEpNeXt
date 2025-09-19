@@ -1,0 +1,12 @@
+**/*.pyc
+**/*.pt
+log/
+ssh_config_setting,txt
+split25_audio_shape,txt
+valid_audio_shape,txt
+config/
+calc_models/
+=0.11
+=2.0.0
+valid_audio_shape.txt
+test_audio_shape.txt
